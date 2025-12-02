@@ -1,0 +1,435 @@
+/*------------------HG-Landing2------------------------------*/
+.home-banner{
+    width: 100%;
+    height: 80vh;
+    position: relative;
+    background-repeat: no-repeat;
+    background-position: left top;
+    background-size: 100% 100%;
+}
+.org-name-box{
+    top: 30%;
+    width: 250px;
+    height: 300px;
+    position: absolute;
+}
+div.vertical-line{
+    top: 30%;
+    width: 1px; /* Line width */
+    background-color: white; /* Line color */
+    height: 300px; /* Override in-line if you want specific height. */
+    left: 300px;
+    position: absolute;
+}
+.org-name-box .org-name{
+    /* top: 20px; */
+    padding-top: 20px;
+    position: relative;
+}
+.org-name a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    font-weight: 500;
+    /* cursor: pointer; */
+}
+.tab-content-box{
+    top: 30%;
+    width: 900px;
+    height: 300px;
+    left: 320px;
+    position: absolute;
+    color: white;
+}
+.tab-content-box .org-title{
+    padding-top: 100px;
+    font-size: 20px;
+    font-weight: 500;
+    position: relative;
+    padding-bottom: 10px;
+}
+.tab-content-box .org-content{
+    font-size: 30px;
+    font-weight: 300;
+    position: relative;
+    padding-bottom: 10px;
+    line-height: 37px;
+}
+.hg-btn{
+    color: white;
+    padding: 7px 25px;
+    background-color: #FF4817;
+    border-radius: 40px;
+    font-size: 16px;
+    box-shadow: 0px 4px 6px -2px rgba(93, 93, 93, 0.5);
+    border: none;
+    transition: all ease-in-out 0.5s;
+    cursor: pointer;
+
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+}
+a.hg-btn{
+    text-decoration: none;
+}
+.tab-content-box a:hover{
+    color:  #FF4817;
+    background-color: #071949;
+}
+
+
+
+/*Banner Styling Start Here*/
+/*.hero-panel {*/
+/*  width: 100%;*/
+  /* height: 80vh; */
+/*  min-height:580px;*/
+/*  display: inline-block;*/
+/*  position: relative;*/
+/*  background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),*/
+/*    url("../images/banner-image5.jpg");*/
+/*  background-size: cover;*/
+/*  background-repeat: no-repeat;*/
+/*  background-position: center;*/
+/*  padding: 80px 250px;*/
+/*}*/
+
+/*.hero-panel{*/
+/*    width:100%;*/
+/*    position: relative;*/
+/*}*/
+
+/*.hero-panel .image-box {*/
+/*  width: 100%;*/
+/*  min-height: 580px;*/
+/*  background-size: cover;*/
+/*  background-repeat: no-repeat;*/
+/*  background-position: center;*/
+/*}*/
+
+/*.hero-panel .inner-box1 a {*/
+/*    border:1px solid #000000;*/
+/*    color: #ffffff;*/
+/*    background-color: #ff4817;*/
+/*    width: 209px;*/
+/*    height: 61px;*/
+/*    font-size: 18px;*/
+/*    font-weight: 500;*/
+/*    text-align: center;*/
+/*    border-radius: 6px;*/
+/*    margin-bottom: 31px;*/
+/*    display: flex;*/
+/*    justify-content: center;*/
+/*    align-items: center;*/
+/*    transition:all 0.7s;*/
+/*}*/
+
+/*.hero-panel .inner-box1 a:hover{*/
+/*    color:#FF4817;*/
+/*    background-color:#101B47;*/
+/*}*/
+
+/*.hero-panel .inner-content {*/
+/*  height: 100%;*/
+/*  display: flex;*/
+/*  flex-direction: column;*/
+/*  justify-content:center;*/
+/*}*/
+
+/*.hero-panel .inner-content h2 {*/
+/*  color: #ff4817;*/
+/*  font-size: 48px;*/
+/*  margin-bottom: 20px;*/
+  /*margin-top: 63px;*/
+/*}*/
+
+/*.hero-panel .inner-content span {*/
+/*  color: #ffffff;*/
+/*}*/
+
+/*.hero-panel .inner-content p {*/
+/*  color: #ffffff;*/
+/*  font-size: 22px;*/
+/*  font-weight: 500;*/
+/*}*/
+
+/*.hero-panel .content-box {*/
+/*  width:100%;*/
+/*  position: absolute;*/
+/*  top: 0%;*/
+/*  left: 0%;*/
+/*  z-index: 1;*/
+/*  padding: 80px 250px;*/
+/*}*/
+
+
+/*@media (max-width:992px){*/
+/*     .hero-panel {*/
+/*    padding: 0px 0px;*/
+/*  }*/
+/*  .hero-panel .inner-box1 {*/
+/*    display:flex;*/
+/*    justify-content:space-evenly;*/
+/*    align-items:center;*/
+/*    margin-top:25px;*/
+/*    background-color:rgba(0, 0, 0, 0.4);*/
+/*    padding: 16px 0px;*/
+/*  }*/
+
+/*  .hero-panel .inner-box1 a {*/
+/*    color: #ffffff;*/
+/*    background-color:transparent;*/
+/*    width:100%;*/
+/*    height:auto;*/
+/*    font-size: 16px;*/
+/*    font-weight: 400;*/
+/*    border-radius:0px;*/
+/*    margin-bottom:0px;*/
+/*    border:0px;*/
+/*  }*/
+
+/*  .hero-panel .inner-content {*/
+/*    padding: 10px;*/
+/*    text-align:left;*/
+/*  }*/
+
+/*  .hero-panel .inner-content h2 {*/
+/*    font-size:46px;*/
+/*    font-weight: 700;*/
+/*    margin-bottom: 16px;*/
+/*    margin-top:14px;*/
+/*  }*/
+
+/*  .hero-panel .inner-content p {*/
+/*    font-size:24px;*/
+/*    font-weight: 400;*/
+/*  }*/
+
+/*  .hero-panel .inner-content p br {*/
+/*    display: none;*/
+/*  }*/
+  
+/*  .hero-panel .content-box {*/
+/*    padding:0px;*/
+/*    height: auto;*/
+/*    top: unset;*/
+/*    bottom: 0%;*/
+/*  }*/
+/*}*/
+/*@media (max-width: 768px) {*/
+/*  .hero-panel .inner-content {*/
+/*    padding: 10px;*/
+/*    text-align:center;*/
+/*  }*/
+  
+/*  .hero-panel .inner-box1 a {*/
+/*    font-size: 12px;*/
+/*  }*/
+  
+/*  .hero-panel .inner-box1 {*/
+/*    padding: 10px 0px;*/
+/*  }*/
+  
+/*  .hero-panel .inner-content h2 {*/
+/*    font-size:26px;*/
+/*  }*/
+  
+/*  .hero-panel .inner-content p {*/
+/*    font-size: 15px;*/
+/*  }*/
+
+/*}*/
+/*Banner Styling End Here*/
+/*Hero(Banner) Panel Styling Start Here*/
+/*Hero(Banner) Panel Styling Start Here*/
+.hero-panel {
+  width: 100%;
+  position: relative;
+}
+
+.hero-panel::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0%;
+  left: 0%;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 4;
+}
+
+.hero-panel .image-box {
+  width: 100%;
+  min-height: 580px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.hero-panel .content-box {
+  width: 100%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+}
+
+.hero-panel .inner-content {
+  width: 58.33%;
+  margin: auto;
+  text-align: center;
+}
+
+.hero-panel .inner-content h2 {
+  color: #ff4817;
+  font-size: 48px;
+  margin-bottom: 20px;
+  margin-top: 63px;
+}
+
+.hero-panel .inner-content h2 span {
+  color: #fff;
+}
+
+.hero-panel .inner-content p {
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.hero-panel .hotspec-landing-btn {
+  border: 1px solid #000000;
+  color: #ffffff;
+  background-color: #ff4817;
+  width: 100%;
+  height: 61px;
+  font-size: 15px;
+  font-weight: 500;
+  text-transform: uppercase;
+  text-align: center;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  transition: all 0.8s;
+  padding: 0px 5px;
+  align-content: center;
+}
+
+.hero-panel .hotspec-landing-btn:hover {
+  color: #ff4817;
+  background-color: #101b47;
+}
+
+.hero-panel .button-slider {
+  margin-top: 25px;
+}
+/*Banner Styling End Here*/
+/*Banner Section Media Queries Start Here*/
+@media (max-width: 1200px) {
+  .hero-panel {
+    padding: 0px 0px;
+  }
+
+  .hero-panel .content-box {
+    top: unset;
+    bottom: 0%;
+    left: 0%;
+    transform: translate(0%, 0%);
+  }
+
+  .hero-panel .inner-content {
+    width: 100%;
+    padding: 10px;
+    padding-right: 100px;
+    text-align: left;
+  }
+
+  .hero-panel .inner-box1 {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 5px;
+    margin-top: 30px;
+  }
+
+  .hero-panel .inner-content h2 {
+    font-size: 46px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    margin-top: 14px;
+  }
+
+  .hero-panel .inner-content p {
+    font-size: 24px;
+    font-weight: 400;
+  }
+
+  .hero-panel .hotspec-landing-btn {
+    color: #ffffff;
+    background-color: transparent;
+    /* height: auto; */
+    line-height: normal;
+    font-size: 14px;
+    text-transform: capitalize;
+    border-radius: 0px;
+    margin-bottom: 0px;
+    padding: 9px;
+    border: 0px;
+  }
+
+  .hero-panel .button-slider .owl-stage-outer {
+    background-color: rgba(0, 0, 0, 0.5);
+  }
+
+  .hero-panel .button-slider .owl-nav .owl-prev,
+  .hero-panel .button-slider .owl-nav .owl-next {
+    color: #ffffff;
+    font-size:33px;
+    position: absolute;
+    top:37%;
+  }
+
+  .hero-panel .button-slider .owl-nav .owl-prev {
+    left: -9px;
+  }
+
+  .hero-panel .button-slider .owl-nav .owl-next {
+    right:-9px;
+  }
+
+  .hero-panel .button-slider .owl-nav{
+    margin-top:0px;
+  }
+
+  .hero-panel .button-slider .owl-nav [class*=owl-]:hover{
+    background-color:transparent;
+  }
+}
+
+@media (max-width: 992px) {
+  .hero-panel .inner-content {
+    padding-right: 0px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-panel .inner-content {
+    text-align: center;
+    padding: 0px;
+  }
+
+  .hero-panel .inner-content h2 {
+    font-size: 26px;
+  }
+
+  .hero-panel .inner-content p {
+    font-size: 15px;
+  }
+
+  .hero-panel .hotspec-landing-btn {
+    font-size: 12px;
+    padding: 7px;
+  }
+}
+/*Hero(Banner) Panel Styling Start Here*/
+
+/*Hero(Banner) Panel Styling Start Here*/
